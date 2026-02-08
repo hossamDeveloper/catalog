@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance and Operation Instructions For Nobel Cooling Towers</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto 20px auto;
+            background: white;
+            padding: 20mm;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            page-break-after: always;
+            box-sizing: border-box;
+        }
+        h1, h2, h3 {
+            color: #0a5275;
+        }
+        h1 {
+            text-align: center;
+            border-bottom: 3px solid #0a5275;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h2 {
+            border-bottom: 1px solid #a3c2d8;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        ul, ol {
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+            font-size: 12px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #eaf2f8;
+            font-weight: bold;
+        }
+        .image-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .expressive-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .image-caption {
+            font-size: 12px;
+            color: #666;
+            margin-top: 8px;
+            font-style: italic;
+        }
+        .note {
+            background-color: #fffbe6;
+            border-left: 4px solid #f1c40f;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+        .warning {
+            background-color: #fdedec;
+            border-left: 4px solid #e74c3c;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+        .toc {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #0a5275;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        .procedure-table th, .procedure-table td {
+            text-align: center;
+        }
+        .troubleshooting-table th {
+            text-align: center;
+        }
+        .troubleshooting-table td:first-child {
+            font-weight: bold;
+        }
+        .two-column {
+            display: flex;
+            gap: 20px;
+        }
+        .two-column > div {
+            flex: 1;
+        }
+        .intro-hero {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            margin-bottom: 24px;
+        }
+        .intro-hero .intro-image-wrap {
+            flex: 0 0 42%;
+            min-width: 200px;
+        }
+        .intro-hero .intro-image-wrap .expressive-image {
+            width: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(10, 82, 117, 0.12);
+        }
+        .intro-hero .intro-text {
+            flex: 1;
+        }
+        .intro-hero .intro-title {
+            color: #0a5275;
+            font-size: 1.15em;
+            margin: 0 0 12px 0;
+            line-height: 1.4;
+        }
+        .intro-hero .intro-body p {
+            margin: 0 0 14px 0;
+            text-align: justify;
+        }
+        .intro-hero .intro-body p:last-child {
+            margin-bottom: 0;
+        }
+        .intro-note {
+            background: linear-gradient(135deg, #eaf2f8 0%, #f0f7fc 100%);
+            border: 1px solid #a3c2d8;
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-top: 20px;
+            font-size: 0.95em;
+        }
+        .intro-note strong {
+            color: #0a5275;
+        }
+        @media (max-width: 600px) {
+            .intro-hero {
+                flex-direction: column;
+            }
+            .intro-hero .intro-image-wrap {
+                flex: 1 1 auto;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Page 1: Title Page -->
+<div class="page">
+    <h1>Maintenance and Operation Instructions</h1>
+    <h2 style="text-align: center; border: none; margin-top: 0;">For Nobel Cooling Towers</h2>
+    <div class="image-container">
+        <img src="dds.jpg" alt="Modern industrial cooling towers at a power plant" class="expressive-image" style="max-height: 500px;">
+        <p class="image-caption">Nobel Evaporative Cooling Systems are engineered for performance and reliability.</p>
+    </div>
+    <div style="text-align: center; margin-top: 40px;">
+        <p><strong>Document Content:</strong> Maintenance Instructions Cooling Towers Final.pdf</p>
+        <p><strong>For further assistance:</strong> Contact your local Nobel representative or visit <a href="http://www.nobeleng.com" target="_blank">www.nobeleng.com</a></p>
+    </div>
+</div>
+
+<!-- Page 2: Table of Contents -->
+<div class="page">
+    <h1>Table of Contents</h1>
+    <div class="toc">
+        <ul>
+            <li><a href="#introduction">Introduction...............................................................................................................1</a></li>
+            <li><a href="#safety-precautions">Safety Precautions.....................................................................................................2</a></li>
+            <li><a href="#pre-operational-start-up-checklist">Pre-Operational Start-Up Checklist...........................................................................4</a></li>
+            <li><a href="#maintenance-program">Maintenance Program...............................................................................................7</a></li>
+            <li><a href="#sequence-of-operation">Sequence of Operation..............................................................................................8</a></li>
+            <li><a href="#fan-system">Fan System..............................................................................................................10</a></li>
+            <li><a href="#variable-frequency-drives">Variable Frequency Drives......................................................................................14</a></li>
+            <li><a href="#recirculated-water-system">Recirculated Water System (Maintenance) .............................................................17</a></li>
+            <li><a href="#stainless-steel">Stainless Steel..........................................................................................................19</a></li>
+            <li><a href="#troubleshooting">Troubleshooting.......................................................................................................25</a></li>
+            <li><a href="#parts-identification-drawings">Parts Identification Drawings..................................................................................28</a></li>
+        </ul>
+    </div>
+</div>
+
+<!-- Page 3: Introduction -->
+<div class="page">
+    <h1 id="introduction">Introduction</h1>
+  
+    <div class="intro-hero">
+       
+        <div class="intro-text">
+            <p class="intro-title"><strong>Congratulations on your Nobel Evaporative Cooling System!</strong></p>
+            <div class="intro-body">
+                <p>Thank you for choosing Nobel. Our systems are engineered with premium materials and designed to deliver exceptional performance and long-lasting reliability when properly cared for.</p>
+                <p>To protect your investment, we recommend thoroughly cleaning any road salt, dust, or debris from your unit immediately upon arrival. Residue left on the surfaces can lead to premature wear or damage, which falls outside the scope of warranty coverage.</p>
+            </div>
+            <div class="intro-note">
+                <strong>Consistent maintenance matters.</strong> Because many evaporative cooling units are installed in remote areas, routine maintenance is often overlooked. Establishing a consistent maintenance schedule is vital to ensure your system continues to operate at peak efficiency for years to come.
+            </div>
+        
+        </div>
+    </div>
+    <div class="intro-image-wrap">
+        <div class="image-container">
+            <img src="CLOSED_LOOP_COOLING_TOWER.webp" alt="Close-up of a clean, modern cooling tower unit" class="expressive-image">
+            <p class="image-caption">Proper cleaning upon installation is crucial for longevity.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Page 4: Safety Precautions 1 -->
+<div class="page">
+    <h1 id="safety-precautions">Safety Precautions</h1>
+    <h2>1. Personal Protective Equipment (PPE)</h2>
+    <div class="two-column">
+        <div>
+            <ul>
+                <li>Always wear appropriate PPE, including gloves, safety glasses, hard hats, and hearing protection.</li>
+                <li>If handling chemicals, ensure you wear chemical-resistant clothing, gloves, and face shields.</li>
+            </ul>
+        </div>
+        <div>
+            <div class="image-container">
+                <img src="worker-personal-protective-equipment-safety-icons-construction-helmet-gloves-shoes-124652167.webp" alt="Worker wearing full PPE including hard hat, glasses, and gloves" class="expressive-image">
+            </div>
+        </div>
+    </div>
+    <h2>2. Electrical Safety</h2>
+    <ul>
+        <li><strong>Lockout/Tagout (LOTO):</strong> Always implement proper lockout/tagout procedures before performing any maintenance.</li>
+        <li>Ensure that electrical panels and connections are properly grounded and secured.</li>
+        <li>Regularly inspect power cables for wear, fraying, or damage.</li>
+    </ul>
+    <div class="image-container">
+        <img src="lock.jpg" alt="Lockout tagout device on an electrical panel" class="expressive-image" style="max-height: 200px;">
+    </div>
+</div>
+
+<!-- Page 5: Safety Precautions 2 -->
+<div class="page">
+    <h2>3. Water Treatment and Legionella Control</h2>
+    <ul>
+        <li>Maintain proper water treatment programs to prevent biological growth like Legionella.</li>
+        <li>Regularly clean and disinfect cooling tower basins.</li>
+        <li>Monitor water pH, temperature, and disinfectant levels regularly.</li>
+    </ul>
+    <h2>4. Structural Integrity</h2>
+    <ul>
+        <li>Inspect tower structure (panels, access ladders, platforms) for signs of wear, rust, or damage.</li>
+        <li>Ensure that all access points and ladders are stable, secure, and free from debris.</li>
+    </ul>
+    <h2>5. Water Flow and Drainage</h2>
+    <ul>
+        <li>Ensure that water flow is constant and uninterrupted. Blocked pipes or filters can lead to overheating.</li>
+        <li>Confirm that the drainage system is free from blockages to prevent overflow.</li>
+    </ul>
+    <h2>6. Ventilation and Airflow</h2>
+    <ul>
+        <li>Make sure there is adequate ventilation around the cooling tower.</li>
+        <li>Ensure the fan blades and motors are in good condition and free from obstructions.</li>
+    </ul>
+    <div class="image-container">
+        <img src="clear-air.png" alt="Clear air intake louvers on a cooling tower" class="expressive-image" style="max-height: 300px; width: 300px;">
+    </div>
+</div>
+
+<!-- Page 6: Safety Precautions 3 -->
+<div class="page">
+    <h2>7. Chemical Handling</h2>
+    <ul>
+        <li>Always follow manufacturer's guidelines for storing and handling chemicals.</li>
+        <li>Store chemicals in well-ventilated, secure areas.</li>
+        <li>Ensure chemical containers are properly labeled and have SDS available.</li>
+    </ul>
+    <div class="image-container">
+        <img src="flamearrestor_large.webp" alt="Properly labeled chemical containers in a ventilated area" class="expressive-image" style="max-height: 200px;">
+    </div>
+    <h2>8. Emergency Response and First Aid</h2>
+    <ul>
+        <li>Familiarize all workers with the location of emergency shutoffs, fire extinguishers, first-aid kits, and eyewash stations.</li>
+        <li>Have an emergency evacuation plan in place.</li>
+        <li>Train personnel in basic first aid and CPR.</li>
+    </ul>
+    <h2>10. Regular Inspections and Maintenance</h2>
+    <ul>
+        <li>Conduct routine maintenance and inspections on fans, pumps, motors, and water basin.</li>
+        <li>Check for water leaks, corrosion, and debris accumulation.</li>
+    </ul>
+    <h2>11. Worker Training</h2>
+    <ul>
+        <li>Ensure all personnel are adequately trained to handle the system, with emphasis on understanding risks and safe practices.</li>
+    </ul>
+    <h2>12. Temperature and Pressure Control</h2>
+    <ul>
+        <li>Regularly monitor and maintain operating temperature and pressure within safe limits.</li>
+    </ul>
+</div>
+
+<!-- Page 7: Pre-Operational Start-Up Checklist 1 -->
+<div class="page">
+    <h1 id="pre-operational-start-up-checklist">Pre-Operational Start-Up Checklist</h1>
+    <h2>1. Pre-Start-Up Preparation</h2>
+    <ul>
+        <li>Verify that fan turns freely without any obstructions (by hand).</li>
+        <li>Confirm that structural elements are installed securely.</li>
+        <li>Ensure all electrical wiring is compliant with design specs.</li>
+        <li>Verify plumbing connections are correctly installed.</li>
+        <li>Ensure control panel and instrumentation are installed and calibrated.</li>
+        <li>Confirm water treatment chemicals are stored safely.</li>
+        <li>Ensure air intake and fan areas are unobstructed.</li>
+    </ul>
+    <div class="image-container">
+        <img src="technicalhandel.jpg" alt="Technician inspecting equipment before startup with a clipboard" class="expressive-image" style="max-height: 220px;">
+    </div>
+    <h2>2. Electrical and Control System Checks</h2>
+    <ul>
+        <li>Inspect all electrical connections for proper grounding.</li>
+        <li>Confirm disconnect switches and circuit breakers are correctly installed.</li>
+        <li>Perform a test to confirm control systems function as intended.</li>
+        <li>Verify that all emergency shutoff systems are operational.</li>
+    </ul>
+</div>
+
+<!-- Page 8: Pre-Operational Start-Up Checklist 2 -->
+<div class="page">
+    <h2>3. Fan and Motor Inspection</h2>
+    <ul>
+        <li>Ensure that fan blades are securely mounted, no obstructions.</li>
+        <li>Confirm that fan motors are lubricated, aligned, and ready.</li>
+        <li>Ensure that fan guards and safety features are installed properly.</li>
+    </ul>
+    <div class="image-container">
+        <img src="mechnical.avif" alt="Close-up of a large industrial fan motor and assembly" class="expressive-image" style="max-height: 220px;">
+    </div>
+    <h2>4. Water System Checks</h2>
+    <ul>
+        <li>Ensure the water supply is connected and basin is filled to the recommended level.</li>
+        <li>Verify that all pipes, connections, and seals are correctly installed.</li>
+        <li>Confirm that the water flow rate aligns with design parameters.</li>
+        <li>Verify that water filtration and strainers are installed correctly.</li>
+        <li>Check that the overflow system is correctly aligned.</li>
+    </ul>
+</div>
+
+<!-- Page 9: Pre-Operational Start-Up Checklist 3 -->
+<div class="page">
+    <h2>5. Safety Systems</h2>
+    <ul>
+        <li>Ensure all safety devices (fire extinguishers, first-aid kits, etc.) are installed and meet standards.</li>
+        <li>Verify that all access points and ladders comply with safety standards.</li>
+        <li>Check that emergency stop buttons and alarms are installed and accessible.</li>
+    </ul>
+    <h2>6. Final System Check</h2>
+    <ul>
+        <li>Confirm all system valves are in the correct operational positions.</li>
+        <li>Perform an operational dry run to ensure all components function as designed.</li>
+        <li>Verify that the control system initiates the start-up sequence correctly.</li>
+        <li>Record initial system data (flow rate, temperature, pressure).</li>
+        <li>Monitor key parameters to ensure they are within operational ranges.</li>
+    </ul>
+    <h2>7. Final Checks and Documentation</h2>
+    <ul>
+        <li>Complete operational logs detailing system startup conditions.</li>
+        <li>Verify that all system alarms and sensors are calibrated.</li>
+        <li>Perform a final check for leaks, blockages, or irregularities.</li>
+        <li>Ensure all system documentation is updated and accurate.</li>
+    </ul>
+</div>
+
+<!-- Page 10: Maintenance Program -->
+<div class="page">
+    <h1 id="maintenance-program">Maintenance Program</h1>
+    <div class="table-container">
+        <table class="procedure-table">
+            <thead>
+                <tr>
+                    <th>PROCEDURE</th>
+                    <th>JAN</th><th>FEB</th><th>MAR</th><th>APR</th><th>MAY</th><th>JUN</th>
+                    <th>JUL</th><th>AUG</th><th>SEP</th><th>OCT</th><th>NOV</th><th>DEC</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1. Clean pan strainer (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>2. Clean and flush pan (quarterly)</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+                <tr><td>3. Check bleed-off valve (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>4. Check water distribution system (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>5. Check water operating level (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>6. Check drift eliminators (quarterly)</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+                <tr><td>7. Check fan blades for cracks (quarterly)</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+                <tr><td>8. Check sheaves, bushings (annually)</td><td>✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>9. Lubricate fan shaft bearings (3 months)</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+                <tr><td>10. Check belt tension (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>11. Sliding motor base (annually)</td><td>✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>12. Check fan screens, louvers (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>13. Inspect and clean finish (annually)</td><td>✓</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>14. Check water quality (biological)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>15. Check Belt tension (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>16. Check Motor voltage, current (Q)</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+                <tr><td>17. Check fan shaft (quarterly)</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+                <tr><td>18. Check fan motor (quarterly)</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td><td></td><td></td><td>✓</td></tr>
+                <tr><td>19. Check motor bearings (6 months)</td><td></td><td></td><td></td><td></td><td></td><td>✓</td><td></td><td></td><td></td><td></td><td></td><td>✓</td></tr>
+                <tr><td>20. Check louvers fixation (monthly)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+            </tbody>
+        </table>
+    </div>
+    
+</div>
+
+<!-- Page 11: Sequence of Operation -->
+<div class="page">
+    <h1 id="sequence-of-operation">Sequence of Operation</h1>
+    <h2>System Off / No Load</h2>
+    <p>The system pumps and fans are off. A minimum basin water temperature of 4.5°C must be maintained to prevent freezing, using optional basin heaters.</p>
+    <h2>System Temperature Rises</h2>
+    <ol>
+        <li><strong>Pump On:</strong> The system pump turns on, providing ~10% cooling capacity.</li>
+    </ol>
+    <div class="note">
+        <strong>NOTE:</strong> If the pump alone is sufficient, motor space heaters (if equipped) should be energized while the motor is idle to protect insulation.
+    </div>
+    <ol start="2">
+        <li><strong>Fan On (Low Speed):</strong> If temperature continues to rise, the unit fan cycles on to minimum speed.</li>
+        <li><strong>Fan Speed Increases:</strong> If temperature continues to rise, fan speed is increased up to full speed.</li>
+    </ol>
+    <h2>System Temperature Stabilizes</h2>
+    <p>Control the leaving water temperature by modulating fan speeds (VFDs) or cycling fans on/off.</p>
+    <h2>System Temperature Drops</h2>
+    <p>Decrease fan speed as required.</p>
+   
+</div>
+
+<!-- Page 12: Sequence of Operation (Bypass Mode) -->
+<div class="page">
+    <h2>Bypass Mode</h2>
+    <p>During winter months with minimal cooling load, bypass mode may be used. This allows water to "bypass" the tower’s water distribution system and deposit inlet water directly into the cold water basin.</p>
+    <div class="image-container">
+        <img src="SiphonFlow_IncreasedTextSize-03.png" alt="Diagram showing water flow in a bypass configuration" class="expressive-image" style="max-height: 250px;">
+        <p class="image-caption">Conceptual diagram of a bypass valve configuration for winter operation.</p>
+    </div>
+    <div class="warning">
+        <strong>IMPORTANT:</strong> The bypass valve location should be 4.5 m below the cooling tower cold water basin elevation to assure proper operation and prevent cavitation. This mode continues until water inventory reaches ~26.6°C.
+    </div>
+</div>
+
+<!-- Page 13: Fan System -->
+<div class="page">
+    <h1 id="fan-system">Fan System</h1>
+    <p>The fan systems are rugged but must be checked regularly and lubricated at proper intervals.</p>
+    <h2>Fan Motor Bearings</h2>
+    <p>Motors have permanently lubricated sealed bearings. After extended shutdowns, check with an insulation tester before restarting.</p>
+    <h2>Fan Shaft Ball Bearings</h2>
+    <ul>
+        <li><strong>Induced Draft:</strong> Lubricate every 1,000 hours or 3 months.</li>
+        <li><strong>Forced Draft:</strong> Lubricate every 2,000 hours or 6 months.</li>
+    </ul>
+    <p>Use synthetic waterproof, polyurea-based grease. Feed grease slowly to avoid damaging seals.</p>
+    
+    <h2>Stainless Steel Fan Blades</h2>
+    <p>Annual visual inspections are recommended. Clean and polish with a stainless steel cleaner to remove dirt. Rinse thoroughly.</p>
+</div>
+
+<!-- Page 14: Fan Belt & Gear Drives -->
+<div class="page">
+    <h2>Fan Belt Adjustment</h2>
+    <p>The fan belt tension should be checked at start-up and again after the first 24 hours of operation to correct for any initial stretch. To properly adjust the belt tension, position the fan motor so that the fan belt will deflect approximately 12.7mm when moderate pressure is applied midway between the sheaves. Figure 1 and Figure 2 show two ways to measure this deflection. Belt tension should be checked on a monthly basis. A properly tensioned belt will not "chirp" or "squeal" when the fan motor is started.</p>
+    <div class="image-container" style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+        <figure style="margin: 0; flex: 1; min-width: 200px;">
+            <img src="cor1.jpg" alt="Figure 1 – Measuring belt deflection" class="expressive-image" style="max-height: 220px;">
+            <figcaption class="image-caption">Figure 1</figcaption>
+        </figure>
+        <figure style="margin: 0; flex: 1; min-width: 200px;">
+            <img src="cor2.jpg" alt="Figure 2 – Measuring belt deflection" class="expressive-image" style="max-height: 220px;">
+            <figcaption class="image-caption">Figure 2</figcaption>
+        </figure>
+    </div>
+    <p>On induced draft belt driven units provided with externally mounted motors, as shown in Figure 3, adjustment bolts on the adjustable motor base should have an equal amount of exposed thread for proper sheave and belt alignment.</p>
+    <div class="image-container">
+        <img src="cor3.jpg" alt="Figure 3 – Externally mounted motor, adjustment bolts" class="expressive-image" style="max-height: 220px;">
+        <p class="image-caption">Figure 3</p>
+    </div>
+    <p>On induced draft belt driven units with internally mounted motors, as shown in Figures 4, 5 and 6, a motor adjustment tool is provided. The tool will be found on the adjustment nut. To use, place the hex end over the adjustment nut. Tension the belt by turning the nut in the appropriate direction. When the belts are properly tensioned, tighten the lock nut.</p>
+    <div class="image-container" style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+        <figure style="margin: 0; flex: 1; min-width: 160px;">
+            <img src="cor4.jpg" alt="Figure 4 – Internally mounted motor adjustment" class="expressive-image" style="max-height: 200px;">
+            <figcaption class="image-caption">Figure 4</figcaption>
+        </figure>
+        <figure style="margin: 0; flex: 1; min-width: 160px;">
+            <img src="cor5.jpg" alt="Figure 5 – Internally mounted motor adjustment" class="expressive-image" style="max-height: 200px;">
+            <figcaption class="image-caption">Figure 5</figcaption>
+        </figure>
+        <figure style="margin: 0; flex: 1; min-width: 160px;">
+            <img src="cor6.jpg" alt="Figure 6 – Motor adjustment tool on nut" class="expressive-image" style="max-height: 200px;">
+            <figcaption class="image-caption">Figure 6</figcaption>
+        </figure>
+    </div>
+   
+</div>
+
+<!-- Page 15: Fan System - Capacity Control -->
+<div class="page">
+     <h2>Gear Drives</h2>
+    <p>Induced draft units with gear drives require special maintenance. Refer to the gear manufacturer’s recommended instructions shipped with the unit.</p>
+    <h2>Air Inlet</h2>
+    <p>Inspect air inlet louvers (induced draft) or fan screens (forced draft) monthly to remove any debris blocking airflow.</p>
+    <h2>Fan System – Capacity Control</h2>
+    <p>Methods include: Fan motor cycling, two-speed motors, and Variable Frequency Drives (VFDs). If motors are idle for extended periods, motor space heaters should be energized.</p>
+    <h3>Fan Motor Cycling</h3>
+    <p>Uses a single-stage thermostat sensing water temperature. Contacts are wired in series with the fan motor’s starter.</p>
+    <h3>Two-Speed Motors</h3>
+    <p>Provides an additional step of capacity control. Low speed provides ~60% of full speed capacity. Requires a two-speed motor, a two-stage thermostat, and a proper starter.</p>
+    <div class="note">
+        <strong>IMPORTANT:</strong> A decelerating time delay relay (min. 30 seconds) is required when switching from high to low speed.
+    </div>
+    <h3>Sequence for Two-Fan, Two-Speed Units (Peak Load)</h3>
+    <ol>
+        <li>Both fans on high speed.</li>
+        <li>One fan high, one fan low.</li>
+        <li>Both fans on low speed.</li>
+        <li>One fan low, one fan off.</li>
+        <li>Both fans off.</li>
+        <li>Both fans off, single cell flow.</li>
+    </ol>
+</div>
+
+<!-- Page 16: Variable Frequency Drives -->
+<div class="page">
+    <h1 id="variable-frequency-drives">Variable Frequency Drives (VFDs)</h1>
+    <p>VFDs provide the most precise method of capacity control by adjusting motor voltage and frequency, allowing operation at many different speeds. This can also extend the life of mechanical components.</p>
+    <div class="image-container">
+        <img src="Variable-Frequency-Drive.webp" alt="A modern variable frequency drive (VFD) control panel" class="expressive-image" style="max-height: 220px;">
+    </div>
+    <h3>Sequence for Multi-Fan Units with VFDs (Peak Load)</h3>
+    <ol>
+        <li>VFDs should be synchronized to speed up and slow down uniformly.</li>
+        <li>VFD needs a preset shutoff to prevent water temperatures from becoming too cold.</li>
+        <li>Operating below 20% motor speed achieves little savings; 20% is the lowest recommended speed.</li>
+    </ol>
+    <div class="warning">
+        <strong>WARNING:</strong> Qualified personnel should use proper care, procedures, and tools to prevent injury or property damage.
+    </div>
+</div>
+
+<!-- Page 17: Resonant Frequencies -->
+<div class="page">
+    <h2>Identify and Lockout Harmful Resonant Frequencies</h2>
+    <p>VFDs operate between 20% (12Hz) and 100% (60Hz), creating an opportunity for resonant frequencies. Sustained operation at these frequencies can lead to excessive vibration, fatigue, and failure.</p>
+    <p>Owners must identify and lock out these frequencies during startup. A run-up and run-down test must be performed in the field, stepping through the VFD’s range at 2Hz intervals and noting vibration changes.</p>
+    <div class="image-container">
+        <img src="ss.jpg" alt="Graph showing a frequency spike, indicating a resonant frequency" class="expressive-image" style="max-height: 400px;">
+        <p class="image-caption">A vibration analysis graph can help identify problematic resonant frequencies.</p>
+    </div>
+</div>
+
+<!-- Page 18: Recirculated Water System -->
+<div class="page">
+    <h1 id="recirculated-water-system">Recirculated Water System (Maintenance)</h1>
+    <h2>Suction Strainer in Cold Water Basin</h2>
+    <p>The pan strainer should be removed and cleaned monthly. It's the first line of defense against debris. Ensure it's properly located over the pump suction.</p>
+    <div class="image-container">
+        <img src="secton1.jpg" alt="A technician cleaning a large metal strainer" class="expressive-image" style="max-height: 220px;">
+    </div>
+    <h2>Cold Water Basin</h2>
+    <p>The basin should be checked monthly and flushed quarterly to remove sediment. Keep suction strainers in place during flushing to prevent debris from entering the system. Clean strainers before refilling.</p>
+</div>
+
+<!-- Page 19: Water Level & Makeup Valve -->
+<div class="page">
+    <h2>Operating Level of Water in Cold Water Basin</h2>
+    <p>The operating level should be checked monthly. At initial startup, the unit must be filled to the overflow level, which is above the normal operating level.</p>
+    <div class="image-container">
+        <img src="valve.jpg" alt="Diagram showing correct water level in a cooling tower basin" class="expressive-image" style="max-height: 300px;">
+        <p class="image-caption">Ensure the water level is always above the strainer.</p>
+    </div>
+    <h2>Water Makeup Valve</h2>
+    <p>A mechanical float valve assembly is standard. The water level is adjusted by repositioning the float and threaded rod using the wing nuts.</p>
+    <div class="image-container">
+        <img src="section2.jpg" alt="A typical float valve mechanism for a water tank" class="expressive-image" style="height: 300px;">
+    </div>
+</div>
+
+<!-- Page 20: Stainless Steel -->
+<div class="page">
+    <h1 id="stainless-steel">Stainless Steel</h1>
+    <p>Stainless steel (Type 304 or 316) is the most effective material to extend the life of a cooling tower. Type 316 offers superior corrosion resistance, especially in marine or industrial environments.</p>
+    <p>Stainless steel's corrosion resistance comes from a surface film of chromium oxide. To ensure maximum protection, it must be kept clean and have an adequate supply of oxygen.</p>
+    <div class="image-container">
+        <img src="Custom-Stainless-Steel-Closed-Cooling-Tower-Large-Inventory-of-Cooling-Towers.avif" alt="Clean, polished stainless steel surface of a cooling tower" class="expressive-image" style="max-height: 500px;">
+    </div>
+    <h2>Maintaining the Appearance of Stainless Steel</h2>
+    <p>It's a misconception that stainless steel is stain-proof. It is most effective when kept clean, especially in atmospheres with chlorides or sulfides.</p>
+</div>
+
+<!-- Page 21: Stainless Steel Cleaning Guide 1 -->
+<div class="page">
+    <h2>Stainless Steel Surface Cleaning & Maintenance Guide</h2>
+    <h3>1 – Routine Maintenance (Light Cleaning)</h3>
+    <p><strong>Frequency:</strong> At least once per year; more frequently in marine or industrial environments.</p>
+    <p><strong>Method:</strong> Use a pressure washer (stainless steel components only), household detergents, or ammonia. Rinse thoroughly with clean water.</p>
+    <h3>2 – Minor Surface Dirt (Mild Cleaning)</h3>
+    <p><strong>When to Use:</strong> For lightly soiled surfaces.</p>
+    <p><strong>Procedure:</strong> Lightly scrub with a soft sponge and non-abrasive cleaner. Rinse with warm water, towel dry, and apply a high-quality wax.</p>
+    
+</div>
+
+<!-- Page 22: Stainless Steel Cleaning Guide 2 -->
+<div class="page">
+    <h3>3 – Fingerprints or Grease (Moderately Aggressive Cleaning)</h3>
+    <p><strong>Procedure:</strong> Perform steps 1 & 2. Apply a hydrocarbon-based solvent (e.g., acetone) with a soft cloth. Alternatively, use glass cleaners. Towel dry and apply wax.</p>
+    <div class="warning">
+        <strong>CAUTION:</strong> Use solvents in well-ventilated areas. Do not smoke. Avoid skin contact.
+    </div>
+    <h3>4 – Stains or Light Rust (Aggressive Cleaning)</h3>
+    <p><strong>When to Use:</strong> For minor rust stains or discoloration.</p>
+    <p><strong>Procedure:</strong> Apply chrome, brass, or silver polish, or a mild cream cleaner gently. Rinse, dry, and apply protective wax.</p>
+    <div class="image-container">
+        <img src="open-condenser-oil-cooler-cooling-system-to-check-scale-rust-sludge-copper-pipe-surface-copper-tube-164404267.webp" alt="Rust spots on a stainless steel surface" class="expressive-image" style="max-height: 500px;">
+    </div>
+</div>
+
+<!-- Page 23: Stainless Steel Cleaning Guide 3 -->
+<div class="page">
+    <h3>5 – Heavy Rust, Iron Contamination, or Weld Discoloration (Most Aggressive)</h3>
+    <p><strong>Required Materials:</strong> Hot water, 10–15% oxalic or phosphoric acid solution, ammonia/water mix, high-quality wax.</p>
+    <p><strong>Safety Equipment:</strong> Synthetic rubber gloves, safety goggles, protective apron, adequate ventilation.</p>
+    <p><strong>Procedure:</strong></p>
+    <ol>
+        <li>Rinse the area with hot water.</li>
+        <li>Apply the acid solution with a soft cloth. Do not rub. Let sit for several minutes.</li>
+        <li>Rinse with ammonia and water solution.</li>
+        <li>Rinse again with hot water, dry thoroughly, and apply wax.</li>
+    </ol>
+    <div class="image-container">
+        <img src="peson.jpg" alt="Person in full PPE handling chemicals" class="expressive-image" style="height: 300px;">
+    </div>
+    <div class="note">
+        <strong>IMPORTANT NOTE:</strong> Always test cleaning agents in a small, inconspicuous area first. <strong>NEVER</strong> use coarse abrasives, steel wool, or mineral acids.
+    </div>
+</div>
+
+<!-- Page 24: Troubleshooting -->
+<div class="page">
+    <h1 id="troubleshooting">Troubleshooting</h1>
+    <div class="table-container">
+        <table class="troubleshooting-table">
+            <thead>
+                <tr>
+                    <th>PROBLEM</th>
+                    <th>POSSIBLE CAUSE</th>
+                    <th>REMEDY</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Scaled Inlet Louvers</td>
+                    <td>Improper water treatment, insufficient bleed rates, high solids concentration.</td>
+                    <td>Do not use power washer or wire brush. Remove louver assemblies and let them soak in the cold water basin. The water treatment chemicals will dissolve the scale.</td>
+                </tr>
+                <tr>
+                    <td>Makeup Valve Will Not Shut Off</td>
+                    <td>Makeup water pressure too high (must be 20-50 psi).</td>
+                    <td>Add a pressure reducing valve. For electronic controls, check solenoid pressure range (5-125 psi).</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Debris in solenoid / Frozen float ball / Float ball is full of water.</td>
+                    <td>Clean solenoid / Inspect and replace damaged parts / Check for leaks and replace.</td>
+                </tr>
+                <tr>
+                    <td>Water CONSTANTLY Blowing Out Overflow</td>
+                    <td>Positive pressure in forced draft units; overflow not piped correctly.</td>
+                    <td>Pipe the overflow with a P-trap to an appropriate drain.</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Incorrect water level.</td>
+                    <td>Verify actual operating level vs. O&M recommended levels.</td>
+                </tr>
+                <tr>
+                    <td>Water INTERMITTENTLY Blowing Out Overflow</td>
+                    <td>This is normal.</td>
+                    <td>No action needed.</td>
+                </tr>
+                <tr>
+                    <td>Cold Water Basin Overflowing</td>
+                    <td>Problem with makeup line / Elevation problem in multi-cell unit.</td>
+                    <td>Refer to Makeup Valve section / Ensure units are installed level to one another.</td>
+                </tr>
+                <tr>
+                    <td>Low Pan Water Level</td>
+                    <td>Electronic Water Level Control (EWLC) issue / Float Ball not set correctly.</td>
+                    <td>See EWLC Section / Adjust float ball up or down.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Page 25: Troubleshooting (continued) -->
+<div class="page">
+    <div class="table-container">
+        <table class="troubleshooting-table">
+            <thead>
+                <tr>
+                    <th>PROBLEM</th>
+                    <th>POSSIBLE CAUSE</th>
+                    <th>REMEDY</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Rusting Stainless Steel</td>
+                    <td>Foreign material on surface (e.g., welding slag).</td>
+                    <td>Rust spots are often not the base material corroding. They can be removed with a good cleaning.</td>
+                </tr>
+                <tr>
+                    <td>Overamping Fan Motors</td>
+                    <td>Reduction in air static pressure (e.g., pump off on forced draft unit).</td>
+                    <td>Verify pump is on and water is flowing. Check that design ESP matches actual ESP. Check basin water level.</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Electrical issue / Fan rotation / Mechanical failure / Belt tension.</td>
+                    <td>Check voltage/amps & wiring / Verify correct rotation / Check for free rotation / Check for proper tension.</td>
+                </tr>
+                <tr>
+                    <td>Unusual Motor Noise</td>
+                    <td>Motor running single-phase / Leads connected incorrectly / Bad bearings.</td>
+                    <td>Check wiring & controls / Verify connections against diagram / Check lubrication & replace.</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Electrical unbalance / Rotor unbalance / Cooling fan hitting guard.</td>
+                    <td>Correct voltage/current / Rebalance / Reinstall or replace fan.</td>
+                </tr>
+                <tr>
+                    <td>Incomplete Spray Pattern</td>
+                    <td>Nozzles clogged / Strainer clogged.</td>
+                    <td>Remove nozzles and clean. Flush system / Remove strainer and clean.</td>
+                </tr>
+                <tr>
+                    <td>Fan Noise</td>
+                    <td>Blade rubbing inside of fan cylinder (induced draft).</td>
+                    <td>Adjust cylinder to provide blade tip clearance.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+</div>
+
+<!-- Page 26: Parts Identification Drawings -->
+<div class="page">
+    <h1 id="parts-identification-drawings">Parts Identification Drawings</h1>
+    <p>To properly use the following drawings, refer to the various vantage points and associated markers to help you identify the major parts within your cooling tower. Be sure to refer to the option that matches your specific unit and size.</p>
+    <p>These figures provide an overview for identifying larger components. For additional assistance, please contact us.</p>
+    <div class="image-container">
+        <img src="figer1.jpg" alt="Generic technical drawing of an industrial cooling tower" class="expressive-image" style="max-height: 700px;">
+        <p class="image-caption">Figure 1: General Overview and Component Identification.</p>
+    </div>
+</div>
+
+<!-- Page 27: Parts Identification Drawings (continued) -->
+<div class="page">
+    <div class="image-container">
+        <img src="figer2.jpg" alt="Technical drawing showing the fan and motor assembly" class="expressive-image" style="max-height: 700px;">
+        <p class="image-caption">Figure 2: Motor Side View - Fan and Drive System.</p>
+    </div>
+</div>
+
+<!-- Page 28: Parts Identification Drawings (continued) -->
+<div class="page">
+    <div class="image-container">
+        <img src="figer3.jpg" alt="Technical drawing of the water basin and distribution system" class="expressive-image" style="max-height: 700px;">
+        <p class="image-caption">Figure 3: Pan & Plenum Section - Water System Components.</p>
+    </div>
+</div>
+
+</body>
+</html>
